@@ -1,0 +1,12 @@
+# Manual verification checklist (not yet executed)
+- [ ] Start database, API and frontend; GET /api/health returns 200.
+- [ ] Create incident; confirm 201 and record visible after refresh.
+- [ ] Submit invalid title via API; expect 400.
+- [ ] Edit status to Investigating then Resolved; inspect history and metrics.
+- [ ] Search by title; filter by status; clear filters.
+- [ ] Delete incident; verify it disappears after refresh.
+- [ ] Request update for missing valid ID; expect 404; malformed ID expects 400.
+- [ ] Stop API; confirm visible error; restart and retry.
+- [ ] Run client npm run build.
+- [ ] Capture dashboard and incident details screenshots using synthetic data only.
+- [ ] Check git status for secrets.
