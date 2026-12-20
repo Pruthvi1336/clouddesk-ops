@@ -1,0 +1,8 @@
+"Requirement","Cases","Designed","Executed","Risk"
+"Setup","TC-001 to TC-005","5","0","High"
+"Repository","TC-006 to TC-010","5","0","High"
+"Function","TC-011 to TC-015","5","0","High"
+"Cross-file","TC-016 to TC-020","5","0","High"
+"Accuracy","TC-021 to TC-025","5","0","High"
+"Reliability","TC-026 to TC-030","5","0","High"
+"Usability","TC-031 to TC-035","5","0","Medium"
