@@ -1,0 +1,2 @@
+# Evidence collection
+No execution screenshots supplied yet. Name files TC-006-run01.png etc. Capture prompt, complete response, provider/model and relevant source side by side. For defects include repeat runs and redacted CodeZero output logs. Remove tokens, email addresses, passwords and private paths before publishing. Maintain timestamps and commit identifiers. Never use simulated screenshots as evidence.
